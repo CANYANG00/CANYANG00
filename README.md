@@ -1,4 +1,4 @@
-## Hi there 👋
+## 你好，我是CANYANG00 👋
 
 <!--
 **CANYANG00/CANYANG00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+我目前正在学：Python/Web开发
+可以找我聊编程，技术的问题
+如何联系我：zhangtao9926@mails.jlu.edu.cn
